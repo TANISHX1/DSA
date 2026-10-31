@@ -20,10 +20,12 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/TANISHX1/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/TANISHX1/DSA/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 ## Math
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/TANISHX1/DSA/tree/master/0013-roman-to-integer) |
+| [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 | [1411-convert-binary-number-in-a-linked-list-to-integer](https://github.com/TANISHX1/DSA/tree/master/1411-convert-binary-number-in-a-linked-list-to-integer) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/TANISHX1/DSA/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [1610-xor-operation-in-an-array](https://github.com/TANISHX1/DSA/tree/master/1610-xor-operation-in-an-array) |
@@ -149,6 +151,7 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/TANISHX1/DSA/tree/master/0190-reverse-bits) |
 | [0338-counting-bits](https://github.com/TANISHX1/DSA/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
 | [0693-binary-number-with-alternating-bits](https://github.com/TANISHX1/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/TANISHX1/DSA/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
