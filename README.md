@@ -34,6 +34,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TANISHX1/DSA/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/TANISHX1/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TANISHX1/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TANISHX1/DSA/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
@@ -73,6 +75,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
 | [4107-find-missing-elements](https://github.com/TANISHX1/DSA/tree/master/4107-find-missing-elements) |
