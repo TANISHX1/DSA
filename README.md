@@ -65,6 +65,7 @@
 | [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
+| [0485-max-consecutive-ones](https://github.com/TANISHX1/DSA/tree/master/0485-max-consecutive-ones) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/TANISHX1/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANISHX1/DSA/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/TANISHX1/DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
