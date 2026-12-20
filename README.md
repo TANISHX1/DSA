@@ -40,6 +40,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TANISHX1/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/TANISHX1/DSA/tree/master/0061-rotate-list) |
+| [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/TANISHX1/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/TANISHX1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0908-middle-of-the-linked-list](https://github.com/TANISHX1/DSA/tree/master/0908-middle-of-the-linked-list) |
@@ -61,6 +62,7 @@
 | [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/TANISHX1/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/TANISHX1/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
@@ -79,6 +81,7 @@
 | ------- |
 | [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/TANISHX1/DSA/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
 | [4107-find-missing-elements](https://github.com/TANISHX1/DSA/tree/master/4107-find-missing-elements) |
