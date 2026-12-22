@@ -53,6 +53,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/TANISHX1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [3705-find-the-largest-almost-missing-integer](https://github.com/TANISHX1/DSA/tree/master/3705-find-the-largest-almost-missing-integer) |
 | [4107-find-missing-elements](https://github.com/TANISHX1/DSA/tree/master/4107-find-missing-elements) |
 ## Array
@@ -68,6 +69,7 @@
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
 | [0485-max-consecutive-ones](https://github.com/TANISHX1/DSA/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/TANISHX1/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/TANISHX1/DSA/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/TANISHX1/DSA/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -87,6 +89,7 @@
 | [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [4107-find-missing-elements](https://github.com/TANISHX1/DSA/tree/master/4107-find-missing-elements) |
 ## Counting
 |  |
@@ -178,6 +181,7 @@
 | [0338-counting-bits](https://github.com/TANISHX1/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [0693-binary-number-with-alternating-bits](https://github.com/TANISHX1/DSA/tree/master/0693-binary-number-with-alternating-bits) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/TANISHX1/DSA/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [1610-xor-operation-in-an-array](https://github.com/TANISHX1/DSA/tree/master/1610-xor-operation-in-an-array) |
