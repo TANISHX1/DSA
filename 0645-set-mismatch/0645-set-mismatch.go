@@ -1,20 +1,19 @@
 func findErrorNums(nums []int) []int {
 	size := len(nums)
-	missing, duplicate := 0, 0
-    
+	temp := make([]int, size+1)
+	duplicate, missing := 0, 0
 	for i := 0; i < size; i++ {
-		count := 0
-		for j := 0; j < size; j++ {
-			if nums[j] == i+1 {
-				count++
-			}
+		temp[nums[i]]++
+	}
+
+	for i := 1; i < size+1; i++ {
+		if temp[i] > 1 {
+			duplicate = i
 		}
-		if count > 1 {
-			duplicate = i + 1
-		}
-		if count == 0 {
-			missing = i + 1
+		if temp[i] == 0 {
+			missing = i
 		}
 	}
+
 	return []int{duplicate, missing}
 }
