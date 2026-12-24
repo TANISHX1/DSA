@@ -25,6 +25,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/TANISHX1/DSA/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/TANISHX1/DSA/tree/master/0048-rotate-image) |
 | [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 | [1411-convert-binary-number-in-a-linked-list-to-integer](https://github.com/TANISHX1/DSA/tree/master/1411-convert-binary-number-in-a-linked-list-to-integer) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/TANISHX1/DSA/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
@@ -64,6 +65,7 @@
 | [0015-3sum](https://github.com/TANISHX1/DSA/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/TANISHX1/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/TANISHX1/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/TANISHX1/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/TANISHX1/DSA/tree/master/0118-pascals-triangle) |
@@ -200,5 +202,6 @@
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/TANISHX1/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/TANISHX1/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
