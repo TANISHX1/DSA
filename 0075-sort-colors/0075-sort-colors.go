@@ -4,23 +4,15 @@ func sortColors(nums []int) {
 	for i := 0; i < size; i++ {
 		count[nums[i]]++
 	}
-	n := 0
-	i := 0
-	for i < size && n < count[0] {
-		nums[i] = 0
-		i++
+    fmt.Println(count)
+	n := -1
+	for i := 0; i < size;  {
+		j := 0
 		n++
-	}
-	n = 0
-	for i < size && n < count[1] {
-		nums[i] = 1
-		i++
-		n++
-	}
-	n = 0
-	for i < size && n < count[2] {
-		nums[i] = 2
-		i++
-		n++
+		for i < size && j < count[n] {
+			nums[i] = n
+			i++
+			j++
+		}
 	}
 }
