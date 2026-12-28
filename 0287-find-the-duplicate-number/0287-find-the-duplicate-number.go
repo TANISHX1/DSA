@@ -1,11 +1,21 @@
 func findDuplicate(nums []int) int {
-    sort.Ints(nums)
-duplicate:=0
-	for i:=1;i<len(nums);i++{
-		if nums[i-1] == nums[i]{
-		duplicate = nums[i]
-			break
-		}
-	}
-	return duplicate
+    slow := nums[0]
+    fast := nums[0]
+    
+    for {
+        slow = nums[slow]
+        fast = nums[nums[fast]]
+        
+        if slow == fast {
+            break
+        }
+    }
+    
+    slow = nums[0]
+    for slow != fast {
+        slow = nums[slow]
+        fast = nums[fast]
+    }
+    
+    return slow
 }
