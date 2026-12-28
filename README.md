@@ -45,6 +45,7 @@
 | [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/TANISHX1/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/TANISHX1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0908-middle-of-the-linked-list](https://github.com/TANISHX1/DSA/tree/master/0908-middle-of-the-linked-list) |
 | [2128-reverse-prefix-of-word](https://github.com/TANISHX1/DSA/tree/master/2128-reverse-prefix-of-word) |
 ## Hash Table
@@ -75,6 +76,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TANISHX1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/TANISHX1/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/TANISHX1/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
@@ -187,6 +189,7 @@
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/TANISHX1/DSA/tree/master/0190-reverse-bits) |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/TANISHX1/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/TANISHX1/DSA/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
@@ -204,6 +207,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/TANISHX1/DSA/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Matrix
 |  |
@@ -218,4 +222,12 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/TANISHX1/DSA/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
