@@ -56,6 +56,7 @@
 | [0141-linked-list-cycle](https://github.com/TANISHX1/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/TANISHX1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [3705-find-the-largest-almost-missing-integer](https://github.com/TANISHX1/DSA/tree/master/3705-find-the-largest-almost-missing-integer) |
@@ -77,6 +78,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TANISHX1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
+| [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/TANISHX1/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
@@ -100,6 +102,7 @@
 | [0075-sort-colors](https://github.com/TANISHX1/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/TANISHX1/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/TANISHX1/DSA/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/TANISHX1/DSA/tree/master/0645-set-mismatch) |
 | [4107-find-missing-elements](https://github.com/TANISHX1/DSA/tree/master/4107-find-missing-elements) |
@@ -107,6 +110,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -233,4 +237,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
+## BoyerâMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
