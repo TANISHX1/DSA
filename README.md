@@ -78,6 +78,7 @@
 | [0118-pascals-triangle](https://github.com/TANISHX1/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TANISHX1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/TANISHX1/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/TANISHX1/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/TANISHX1/DSA/tree/master/0169-majority-element) |
 | [0228-summary-ranges](https://github.com/TANISHX1/DSA/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
@@ -210,6 +211,7 @@
 | [0053-maximum-subarray](https://github.com/TANISHX1/DSA/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/TANISHX1/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TANISHX1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/TANISHX1/DSA/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/TANISHX1/DSA/tree/master/0338-counting-bits) |
 ## Binary Search Tree
 |  |
@@ -239,7 +241,7 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/TANISHX1/DSA/tree/master/0287-find-the-duplicate-number) |
-## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
+## BoyerÃÂ¢ÃÂÃÂMoore Majority Vote Algorithm
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/TANISHX1/DSA/tree/master/0229-majority-element-ii) |
